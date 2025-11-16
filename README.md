@@ -1,32 +1,16 @@
-# \# 🧠 Handwritten Digit Recognizer
+# Handwritten Digit Recognizer
 
-# 
+This project uses a Convolutional Neural Network (CNN) trained on the MNIST dataset to recognize handwritten digits (0–9).
 
-# A simple deep learning project that recognizes handwritten digits (0–9) using a Convolutional Neural Network (CNN) trained on the MNIST dataset.
+## Features
+- Train a CNN using TensorFlow/Keras.
+- Interactive GUI built with Tkinter for drawing digits.
+- Real-time digit prediction.
 
-# 
-
-# \## 🚀 Features
-
-# \- Uses TensorFlow/Keras for CNN model
-
-# \- GUI built with Tkinter
-
-# \- Draw digits with your mouse and predict instantly
-
-# \- Achieves 99% accuracy on MNIST dataset
-
-# 
-
-# \## 🛠️ Requirements
-
-# Install dependencies:
-
-# ```bash
-
-# pip install -r requirements.txt
-
-
-
-
-
+## Setup
+```bash
+pip install -r requirements.txt
+python digit_recognizer.py  # Train and save model
+python digit_gui.py          # Launch GUI
+```
+"# handwritten-digit-recognizer" 
